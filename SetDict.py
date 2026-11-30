@@ -23,12 +23,12 @@ def unique_extractor(text):
     length = len(extractor)
     return length
 
-"""user_input = input("Enter the sentence : ")
-   result = unique_counter(user_input)
-   result1 = unique_extractor(user_input)
+user_input = input("Enter the sentence : ")
+result = unique_counter(user_input)
+result1 = unique_extractor(user_input)
 
-   print(result)
-   print(result1)"""
+print(result)
+print(result1)
 
 
 #----------------------------------------------------------------------
