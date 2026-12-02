@@ -1,0 +1,33 @@
+{
+    "file-name": "input.txt",
+    "statistics": {
+        "total_words": 19,
+        "unique_words_count": 11
+    },
+    "word_frequency": {
+        "python": 4,
+        "is": 4,
+        "fun": 1,
+        "easy": 2,
+        "to": 2,
+        "learn": 1,
+        "understand": 1,
+        "good": 1,
+        "for": 1,
+        "coding": 1,
+        "career": 1
+    },
+    "unique_words": [
+        "career",
+        "coding",
+        "easy",
+        "for",
+        "fun",
+        "good",
+        "is",
+        "learn",
+        "python",
+        "to",
+        "understand"
+    ]
+}
