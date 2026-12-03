@@ -11,7 +11,6 @@ except requests.exceptions.RequestException as error:
 
 else:
     data = response.json()
-    data = response.json()
     Name = data["name"]
     Username = data["username"]
     Email = data["email"]
