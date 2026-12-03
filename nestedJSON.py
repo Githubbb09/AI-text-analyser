@@ -42,10 +42,10 @@ results = {
     "unique_words": unilist
 }
 
-with open("analysis.json", "w") as file:
+with open("report.json", "w") as file:
     json.dump(results, file, indent = 4)
 
-with open("analysis.json", "r") as f:
+with open("report.json", "r") as f:
     data = json.load(f)
 
 print(data["statistics"]["total_words"])
