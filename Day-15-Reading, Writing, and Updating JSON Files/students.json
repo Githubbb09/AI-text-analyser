@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Manan",
+        "age": 22,
+        "course": "Python"
+    },
+    {
+        "name": "Rahul",
+        "age": 25,
+        "course": "Java"
+    },
+    {
+        "name": "Neha",
+        "age": 24,
+        "course": "AI"
+    },
+    {
+        "name": "Amit",
+        "age": 20,
+        "course": "Python"
+    }
+]
