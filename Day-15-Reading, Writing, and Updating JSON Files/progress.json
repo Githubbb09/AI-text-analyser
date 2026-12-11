@@ -1,0 +1,12 @@
+{
+    "course": "AI Engineering",
+    "completed_days": 15,
+    "topics": [
+        "Python",
+        "Functions",
+        "APIs",
+        "JSON",
+        "File_Handling"
+    ],
+    "currently_learning": "Python File Handling"
+}

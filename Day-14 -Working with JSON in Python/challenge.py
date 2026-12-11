@@ -26,4 +26,3 @@ student["completed_days"] = 14
 # #6
 final_json = json.dumps(student, indent = 4)
 print(final_json)
-
