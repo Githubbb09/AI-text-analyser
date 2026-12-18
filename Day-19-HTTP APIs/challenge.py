@@ -42,4 +42,4 @@ else:
             complete += 1
     
     print("Complete users : ", complete)
-    print("INcomplete users : ", incomplete)
+    print("Incomplete users : ", incomplete)
